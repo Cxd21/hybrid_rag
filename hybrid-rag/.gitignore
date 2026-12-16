@@ -1,0 +1,18 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets & local environment config
+.env
+
+# Large raw PDFs & local vector DB storage
+data/*.pdf
+qdrant_storage/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
