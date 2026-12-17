@@ -1,0 +1,206 @@
+[
+  {
+    "id": "q1",
+    "type": "exact_match",
+    "question": "What was Apple's total net sales for fiscal year 2024?",
+    "expected_sources": [
+      {
+        "filename": "apple_annual_2024.pdf",
+        "page": 25,
+        "printed_page": 22
+      },
+      {
+        "filename": "apple_annual_2024.pdf",
+        "page": 32,
+        "printed_page": 29
+      }
+    ],
+    "expected_answer_points": [
+      "$391,035 million (or $391.0 billion), up 2% compared to FY2023 ($383,285 million)"
+    ]
+  },
+  {
+    "id": "q2",
+    "type": "exact_match",
+    "question": "What was Xiaomi's annual revenue for 2023 in its smartphones segment, and what percentage of total revenue did it represent?",
+    "expected_sources": [
+      {
+        "filename": "xiaomi_annual_2023.pdf",
+        "page": 19,
+        "printed_page": 16
+      }
+    ],
+    "expected_answer_points": [
+      "RMB157,461.3 million (or RMB157.5 billion)",
+      "Accounted for 58.1% of total revenue (down 5.8% from RMB167,217.2 million in 2022)"
+    ]
+  },
+  {
+    "id": "q3",
+    "type": "exact_match",
+    "question": "How many Xiaomi SU7 Series vehicles did Xiaomi deliver in 2024, and what was the ASP of its smart EV?",
+    "expected_sources": [
+      {
+        "filename": "xiaomi_annual_2024.pdf",
+        "page": 21,
+        "printed_page": 20
+      }
+    ],
+    "expected_answer_points": [
+      "136,854 Xiaomi SU7 Series vehicles delivered",
+      "Smart EV ASP was RMB234,479 per unit",
+      "Smart EV revenue was RMB32.1 billion (segment total RMB32.8 billion)"
+    ]
+  },
+  {
+    "id": "q4",
+    "type": "exact_match",
+    "question": "What was Samsung Electronics' DS (Device Solutions) division operating profit or loss in 2024 compared to 2023?",
+    "expected_sources": [
+      {
+        "filename": "samsung_annual_2024.pdf",
+        "page": 81,
+        "printed_page": 79
+      },
+      {
+        "filename": "samsung_annual_2024.pdf",
+        "page": 82,
+        "printed_page": 80
+      }
+    ],
+    "expected_answer_points": [
+      "2024 DS operating profit: KRW 15,094,486 million",
+      "2023 DS operating loss: KRW (14,879,458) million"
+    ]
+  },
+  {
+    "id": "q5",
+    "type": "exact_match",
+    "question": "What was the European Commission fine imposed on Apple in April 2025 under the DMA Article 5(4) investigation?",
+    "expected_sources": [
+      {
+        "filename": "apple_annual_2025.pdf",
+        "page": 21,
+        "printed_page": 18
+      }
+    ],
+    "expected_answer_points": [
+      "€500 million fine imposed on April 23, 2025",
+      "Issued a cease and desist order requiring removal of technical/commercial anti-steering restrictions"
+    ]
+  },
+  {
+    "id": "q6",
+    "type": "exact_match",
+    "question": "Which German air conditioning manufacturer did Samsung Electronics acquire 100% of in 2025, and what was the goodwill recognized?",
+    "expected_sources": [
+      {
+        "filename": "samsung_annual_2025.pdf",
+        "page": 95,
+        "printed_page": 95
+      }
+    ],
+    "expected_answer_points": [
+      "FläktGroup",
+      "Cash consideration transferred: KRW 2,416,554 million",
+      "Goodwill recognized: KRW 1,760,178 million"
+    ]
+  },
+  {
+    "id": "q7",
+    "type": "exact_match",
+    "question": "What was Apple's R&D expense in fiscal year 2026, and what percentage of total net sales did it represent?",
+    "expected_sources": [
+      {
+        "filename": "apple_annual_2026.pdf",
+        "page": 30,
+        "printed_page": 27
+      }
+    ],
+    "expected_answer_points": [
+      "$45,765 million (up 32% from $34,550 million in FY2025)",
+      "Represented 10% of total net sales"
+    ]
+  },
+  {
+    "id": "q8",
+    "type": "conceptual",
+    "question": "What supply chain risks did Xiaomi highlight in its 2023 annual report?",
+    "expected_sources": [
+      {
+        "filename": "xiaomi_annual_2023.pdf",
+        "page": 100,
+        "printed_page": 97
+      }
+    ],
+    "expected_answer_points": [
+      "Reliance on limited/single-region or single-vendor sources for key components (e.g., chips)",
+      "Concentration of supplier production lines in China creating freight, pricing, and delivery risks",
+      "Industry-wide supply shortages, volatile price fluctuations, geopolitics, tariffs, and FX risk"
+    ]
+  },
+  {
+    "id": "q9",
+    "type": "conceptual",
+    "question": "Why did Apple's effective tax rate jump to 24.1% in fiscal year 2024 compared to 14.7% in 2023?",
+    "expected_sources": [
+      {
+        "filename": "apple_annual_2024.pdf",
+        "page": 28,
+        "printed_page": 25
+      },
+      {
+        "filename": "apple_annual_2024.pdf",
+        "page": 43,
+        "printed_page": 40
+      }
+    ],
+    "expected_answer_points": [
+      "One-time net income tax charge of $10.2 billion related to the European Commission State Aid Decision",
+      "Higher effective tax rate on foreign earnings and lower tax benefits from share-based compensation"
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "conceptual",
+    "question": "How did Xiaomi's Smart EV, AI and other new initiatives segment perform in 2025, and did it achieve operating profitability?",
+    "expected_sources": [
+      {
+        "filename": "xiaomi_annual_2025.pdf",
+        "page": 17,
+        "printed_page": 14
+      }
+    ],
+    "expected_answer_points": [
+      "Segment revenue reached RMB106.1 billion (up 223.8% YoY), with gross profit margin of 24.3%",
+      "Achieved positive income from operations for the first time, of RMB0.9 billion",
+      "Delivered 411,082 vehicles in 2025"
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "conceptual",
+    "question": "How does Apple describe the impact of AI agents and nondeterministic AI technologies on its business risks in its 2026 Form 10-K?",
+    "expected_sources": [
+      {
+        "filename": "apple_annual_2026.pdf",
+        "page": 16,
+        "printed_page": 13
+      }
+    ],
+    "expected_answer_points": [
+      "Autonomous/agentic AI systems may take unauthorized actions, exceed permissions, or conceal/manipulate information",
+      "Nondeterministic behavior makes testing and auditing difficult; errors can compound across multistep workflows",
+      "Privacy, cybersecurity, IP infringement, and divergent global AI regulatory risks"
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "unanswerable",
+    "question": "What is Apple's projected revenue target for fiscal year 2030?",
+    "expected_sources": [],
+    "expected_answer_points": [
+      "Should abstain: not enough evidence found in the uploaded documents"
+    ]
+  }
+]
