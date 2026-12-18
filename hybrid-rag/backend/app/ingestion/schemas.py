@@ -20,3 +20,14 @@ class ParsedDocument(BaseModel):
         default_factory=lambda: datetime.now(timezone.utc),
         description="UTC timestamp when parsing completed",
     )
+
+
+class DocumentChunk(BaseModel):
+    """A single overlapping text chunk ready for dense & BM25 indexing."""
+    chunk_id: str = Field(..., description="Deterministic unique ID for the chunk")
+    document_id: str = Field(..., description="Parent document ID")
+    filename: str = Field(..., description="Source filename")
+    page_number: int = Field(..., ge=1, description="1-indexed PDF page number")
+    chunk_index: int = Field(..., ge=0, description="0-indexed position within the document")
+    text: str = Field(..., min_length=1, description="Chunk text content")
+    char_count: int = Field(..., ge=1, description="Number of characters in the chunk")
