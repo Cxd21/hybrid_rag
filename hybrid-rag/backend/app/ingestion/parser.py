@@ -2,7 +2,7 @@ import hashlib
 import re
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf # PyMuPDF
 
 from backend.app.ingestion.schemas import ExtractedPage, ParsedDocument
 
@@ -53,7 +53,7 @@ def clean_text(raw_text: str) -> str:
 def parse_pdf(file_path: Path) -> list[ExtractedPage]:
     """Extract and clean text page-by-page from a PDF using PyMuPDF."""
     pages: list[ExtractedPage] = []
-    with fitz.open(file_path) as doc:
+    with pymupdf.open(file_path) as doc:
         for index, page in enumerate(doc):
             raw_text = page.get_text("text")
             cleaned = clean_text(raw_text)
