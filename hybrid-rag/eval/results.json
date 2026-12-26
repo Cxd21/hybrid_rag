@@ -1,0 +1,474 @@
+[
+  {
+    "mode": "bm25",
+    "top_k": 5,
+    "answerable_count": 11,
+    "hit_rate_at_k": 0.0,
+    "mrr": 0.0,
+    "unanswerable_count": 1,
+    "abstention_accuracy": 0.0,
+    "avg_latency_ms": 50.75,
+    "details": [
+      {
+        "id": "q1",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 20.4277,
+        "latency_ms": 525.85
+      },
+      {
+        "id": "q2",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 35.3345,
+        "latency_ms": 7.73
+      },
+      {
+        "id": "q3",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 19.6641,
+        "latency_ms": 9.24
+      },
+      {
+        "id": "q4",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 21.2496,
+        "latency_ms": 7.51
+      },
+      {
+        "id": "q5",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 56.6867,
+        "latency_ms": 10.04
+      },
+      {
+        "id": "q6",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 27.0107,
+        "latency_ms": 7.78
+      },
+      {
+        "id": "q7",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 40.3868,
+        "latency_ms": 5.84
+      },
+      {
+        "id": "q8",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 14.5304,
+        "latency_ms": 4.87
+      },
+      {
+        "id": "q9",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 38.8363,
+        "latency_ms": 6.76
+      },
+      {
+        "id": "q10",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 27.7529,
+        "latency_ms": 9.83
+      },
+      {
+        "id": "q11",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 28.4823,
+        "latency_ms": 10.03
+      },
+      {
+        "id": "q12",
+        "type": "unanswerable",
+        "abstained": false,
+        "top_score": 18.8758,
+        "latency_ms": 3.5
+      }
+    ]
+  },
+  {
+    "mode": "dense",
+    "top_k": 5,
+    "answerable_count": 11,
+    "hit_rate_at_k": 0.0,
+    "mrr": 0.0,
+    "unanswerable_count": 1,
+    "abstention_accuracy": 0.0,
+    "avg_latency_ms": 552.69,
+    "details": [
+      {
+        "id": "q1",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.8251,
+        "latency_ms": 5734.03
+      },
+      {
+        "id": "q2",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.6961,
+        "latency_ms": 56.43
+      },
+      {
+        "id": "q3",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.5993,
+        "latency_ms": 66.85
+      },
+      {
+        "id": "q4",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.6713,
+        "latency_ms": 64.15
+      },
+      {
+        "id": "q5",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.7664,
+        "latency_ms": 76.64
+      },
+      {
+        "id": "q6",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.5386,
+        "latency_ms": 158.88
+      },
+      {
+        "id": "q7",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.809,
+        "latency_ms": 163.88
+      },
+      {
+        "id": "q8",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.6823,
+        "latency_ms": 64.74
+      },
+      {
+        "id": "q9",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.7354,
+        "latency_ms": 64.21
+      },
+      {
+        "id": "q10",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.6356,
+        "latency_ms": 62.65
+      },
+      {
+        "id": "q11",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.7073,
+        "latency_ms": 66.61
+      },
+      {
+        "id": "q12",
+        "type": "unanswerable",
+        "abstained": false,
+        "top_score": 0.7175,
+        "latency_ms": 53.16
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "top_k": 5,
+    "answerable_count": 11,
+    "hit_rate_at_k": 0.0,
+    "mrr": 0.0,
+    "unanswerable_count": 1,
+    "abstention_accuracy": 0.0,
+    "avg_latency_ms": 65.37,
+    "details": [
+      {
+        "id": "q1",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0309,
+        "latency_ms": 59.97
+      },
+      {
+        "id": "q2",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0325,
+        "latency_ms": 75.43
+      },
+      {
+        "id": "q3",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0164,
+        "latency_ms": 71.95
+      },
+      {
+        "id": "q4",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0315,
+        "latency_ms": 64.32
+      },
+      {
+        "id": "q5",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0328,
+        "latency_ms": 62.18
+      },
+      {
+        "id": "q6",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0315,
+        "latency_ms": 67.27
+      },
+      {
+        "id": "q7",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0328,
+        "latency_ms": 64.46
+      },
+      {
+        "id": "q8",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0325,
+        "latency_ms": 55.25
+      },
+      {
+        "id": "q9",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0318,
+        "latency_ms": 71.19
+      },
+      {
+        "id": "q10",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0298,
+        "latency_ms": 68.64
+      },
+      {
+        "id": "q11",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.0328,
+        "latency_ms": 66.55
+      },
+      {
+        "id": "q12",
+        "type": "unanswerable",
+        "abstained": false,
+        "top_score": 0.032,
+        "latency_ms": 57.16
+      }
+    ]
+  },
+  {
+    "mode": "hybrid_rerank",
+    "top_k": 5,
+    "answerable_count": 11,
+    "hit_rate_at_k": 0.0,
+    "mrr": 0.0,
+    "unanswerable_count": 1,
+    "abstention_accuracy": 0.0,
+    "avg_latency_ms": 2300.0,
+    "details": [
+      {
+        "id": "q1",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 6.4419,
+        "latency_ms": 4422.57
+      },
+      {
+        "id": "q2",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 4.2644,
+        "latency_ms": 2371.03
+      },
+      {
+        "id": "q3",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": -6.9584,
+        "latency_ms": 2248.86
+      },
+      {
+        "id": "q4",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 0.9404,
+        "latency_ms": 2211.46
+      },
+      {
+        "id": "q5",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 7.1807,
+        "latency_ms": 2067.05
+      },
+      {
+        "id": "q6",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": -4.3235,
+        "latency_ms": 2199.51
+      },
+      {
+        "id": "q7",
+        "type": "exact_match",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 6.4013,
+        "latency_ms": 1915.01
+      },
+      {
+        "id": "q8",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": -2.6666,
+        "latency_ms": 1633.47
+      },
+      {
+        "id": "q9",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 3.4817,
+        "latency_ms": 2308.7
+      },
+      {
+        "id": "q10",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": -4.8903,
+        "latency_ms": 2496.89
+      },
+      {
+        "id": "q11",
+        "type": "conceptual",
+        "expected_filename": "",
+        "expected_pages": [],
+        "first_match_rank": null,
+        "top_score": 2.9412,
+        "latency_ms": 1783.46
+      },
+      {
+        "id": "q12",
+        "type": "unanswerable",
+        "abstained": false,
+        "top_score": -0.7598,
+        "latency_ms": 1941.94
+      }
+    ]
+  }
+]
