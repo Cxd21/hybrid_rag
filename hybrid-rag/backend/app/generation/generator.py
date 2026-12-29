@@ -6,7 +6,7 @@ from backend.app.core.config import settings
 from backend.app.retrieval.dense import RetrievedChunk
 
 # Minimum Cross-Encoder logit score required to attempt answering
-DEFAULT_ABSTENTION_THRESHOLD = -2.0
+DEFAULT_ABSTENTION_THRESHOLD = 0.0
 
 SYSTEM_PROMPT = """You are a precise financial analysis assistant.
 Answer the user's question using ONLY the provided context chunks.

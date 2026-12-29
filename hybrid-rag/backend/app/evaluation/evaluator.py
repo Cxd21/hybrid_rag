@@ -89,14 +89,30 @@ def evaluate_mode(
                     "abstained": gen.abstained,
                     "top_score": round(top_score, 4) if top_score is not None else None,
                     "latency_ms": round(latency_ms, 2),
+                    "expected_filename": expected_sources[0]["filename"] if expected_sources else "",
+                    "expected_pages": [s["page"] for s in expected_sources if "page" in s],
                 }
             )
+            continue
+
+        expected_sources = item.get("expected_sources", [])
+        # Build list of (filename, page) pairs to match against
+        expected_pairs = [
+            (s["filename"].lower(), s.get("page"))
+            for s in expected_sources
+        ]
+
+        if q_type == "unanswerable":
+            ...
             continue
 
         answerable_count += 1
         first_match_rank: int | None = None
         for rank, chunk in enumerate(chunks, start=1):
-            if is_chunk_match(chunk, expected_file, expected_pages):
+            if any(
+                chunk.filename.lower() == fname and (page is None or chunk.page_number == page)
+                for fname, page in expected_pairs
+            ):
                 first_match_rank = rank
                 break
 
